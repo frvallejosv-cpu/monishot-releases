@@ -1,0 +1,5 @@
+{
+    "version": "1.9.3",
+    "download_url": "https://github.com/frvallejosv-cpu/monishot-releases/releases/latest",
+    "release_notes": "El aviso de actualizaciones usa este repositorio publico. Arranque en frio mas fluido, paquete de Qt mas ordenado y menos avisos al iniciar."
+}
