@@ -1,5 +1,5 @@
 {
-    "version": "1.9.4",
+    "version": "1.9.5",
     "download_url": "https://github.com/frvallejosv-cpu/monishot-releases/releases/latest",
-    "release_notes": "MoniShot mucho mas liviano: instalador de 24,9 MB (antes 83,8 MB) y 73,8 MB instalado (antes 304 MB). FFmpeg a medida, sin ffplay ni ffprobe."
+    "release_notes": "Nuevo selector de codificador de video (Automatico, NVIDIA, AMD, Intel o CPU) en Opciones > General. Automatico prioriza la GPU dedicada, con respaldo seguro."
 }
